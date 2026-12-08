@@ -1,0 +1,14 @@
+{
+  "name": "monvo",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "mobile:start": "npm --prefix apps/mobile run start",
+    "mobile:typecheck": "npm --prefix apps/mobile exec tsc -- --noEmit",
+    "mobile:test": "node --test apps/mobile/test/core.test.ts",
+    "api:dev": "npm --prefix apps/api run dev",
+    "api:typecheck": "npm --prefix apps/api run typecheck",
+    "api:test": "npm --prefix apps/api run test",
+    "test": "npm run mobile:test && npm run api:test"
+  }
+}
